@@ -18,6 +18,6 @@ size_input is the size of the image inline
 LR = 0.1
 LR is the learning rate
 
-
+Need to install opencv.
 
 
