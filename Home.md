@@ -23,8 +23,9 @@ size_input is the size of the image inline
 LR = 0.1
 LR is the learning rate
 
-./nna to create the neural network
-./nnv to test
+**_python nna.py_** to create the neural network
+
+_**python nnv.py**_ to test
 
 
 Need to install opencv.
