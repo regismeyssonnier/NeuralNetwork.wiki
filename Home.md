@@ -30,4 +30,4 @@ _**python nnv.py**_ to test
 
 Need to install opencv.
 
-Donwloadd archive.zip to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train and test the neural network
+Donwload archive.zip to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train and test the neural network
