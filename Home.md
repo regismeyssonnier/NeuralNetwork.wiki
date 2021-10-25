@@ -25,9 +25,9 @@ LR is the learning rate
 
 **_python nna.py_** to create the neural network
 
-_**python nnv.py**_ to test
+or **nnpa.py**
 
 
-Need to install opencv.
+Need to install opencv and tensorflow to display the result of nnpa.py.
 
 Donwload archive.zip to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train and test the neural network
