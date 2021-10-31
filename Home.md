@@ -31,3 +31,4 @@ or **nnpa.py**
 Need to install opencv and tensorflow to display the result of nnpa.py.
 
 Donwload archive.zip to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train and test the neural network
+rename the image with the file rename.py
