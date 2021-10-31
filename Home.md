@@ -25,7 +25,7 @@ LR is the learning rate
 
 **_python nna.py_** to create the neural network
 
-or **nnpa.py**
+or **nnpa.py** for best version
 
 
 Need to install opencv and tensorflow to display the result of nnpa.py.
