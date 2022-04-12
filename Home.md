@@ -3,7 +3,7 @@
 ## 📥 1. Informations
 
 You can change the size of the hidden layer
-
+```python
     size_hidden = 16
 
     size_hidden2 = 8
