@@ -21,7 +21,7 @@ You can change the size of the hidden layer
 
     LR = 0.1
     LR is the learning rate
-
+```
 ## 💯  2. How to use it ??? 🍯 
 
 Run **python nna.py** to create the neural network, or **nnpa.py** for best version 👍  !!!
