@@ -28,7 +28,7 @@ Run **python nna.py** to create the neural network, or **nnpa.py** for best vers
 
 ## 💠  3. Installation
 
-Need to install opencv and tensorflow to display the result of nnpa.py.
+_**Need to install**_ **opencv** for the convolution phase and **tensorflow** to display the result of **nnpa.py**.
 
 _**Donwload**_ **archive.zip** to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train 
 and test the neural network.
