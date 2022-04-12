@@ -1,7 +1,6 @@
+# Welcome to the NeuralNetwork wiki!
 
-***
-> Welcome to the NeuralNetwork wiki!
-
+## 📥 1. Informations
 
 You can change the size of the hidden layer
 
@@ -23,17 +22,17 @@ You can change the size of the hidden layer
     LR = 0.1
     LR is the learning rate
 
-***
-
-***
-
+## 💯  2. How to use it ??? 🍯 
 
 **python nna.py** to create the neural network
 
 or **nnpa.py** for best version
 
+## 💠  3. Installation
 
 Need to install opencv and tensorflow to display the result of nnpa.py.
 
-Donwload archive.zip to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train and test the neural network
-rename the image with the file rename.py
+_**Donwload**_ **archive.zip** to https://www.kaggle.com/chetankv/dogs-cats-images for the image to train 
+and test the neural network.
+
+_**Rename**_ the image with the file **rename.py**
