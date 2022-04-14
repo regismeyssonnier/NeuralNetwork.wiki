@@ -128,7 +128,7 @@ The function **`filter_image`** apply the _**filter to the image (convolution)**
 
 ## 2. Pooling
 
-The **pooling** reduces the _**size of the image**_ after each **filter** apply to the image.
+The **pooling** reduces the _**size of the image**_ after each **filter** apply to the image. The function **`pooling_image`** above do this.
 
 ## 3. Why ?
 
