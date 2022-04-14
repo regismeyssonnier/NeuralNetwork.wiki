@@ -24,7 +24,7 @@ You can change the size of the hidden layer
 ```
 ## 💯  2. How to use it ??? 🍯 
 
-Run **python nna.py** to create the neural network, or **nnpa.py** for best version 👍  !!!
+Run **python nnpa.py** to create the neural network 👍  !!!
 
 ## 💠  3. Installation
 
