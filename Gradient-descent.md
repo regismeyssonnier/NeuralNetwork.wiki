@@ -65,5 +65,5 @@ The backprop5 calculate the **weight** for the last layer with the gradient desc
 
 ## 2. Backpropagation technique
 
-This** backpropagation technique** gives **better result**, and run **better with a fastest computer**.
+This **backpropagation technique** gives **better result**, and run **better with a fastest computer**.
 
