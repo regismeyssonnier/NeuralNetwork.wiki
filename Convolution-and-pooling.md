@@ -62,7 +62,13 @@ The function **`filter_image`** apply the _**filter to the image (convolution)**
     	#print(img_rstdhbd[0,0])
     
     	return img_rstbh
-    
+```
+
+## 2. Pooling
+
+The **pooling** reduces the _**size of the image**_ after each **filter** apply to the image. The function **`pooling_image`** below do this.
+
+```python    
     def pooling_image(img, w, h, szk):
     	I = 0
     	imr = np.zeros((h/szk, w/szk), dtype=np.uint8)
@@ -125,10 +131,6 @@ The function **`filter_image`** apply the _**filter to the image (convolution)**
     cv2.imwrite('result.jpg',imp)
     """
 ```
-
-## 2. Pooling
-
-The **pooling** reduces the _**size of the image**_ after each **filter** apply to the image. The function **`pooling_image`** above do this.
 
 ## 3. Why ?
 
