@@ -1,6 +1,6 @@
 ## 1. Propagation (RELU) 
 
-The program the type of _**propagation RELU**_ {if p >= 0 return 1, else return 0 }. You can use if you want the **sigmoid** function, but RELU is better.
+The program the type of _**propagation RELU**_ {if p > 0 return 1, else return 0 }. You can use if you want the **sigmoid** function, but RELU is better.
 
 `calc_output_RELU2` do the RELU function for each hidden layer.
 
