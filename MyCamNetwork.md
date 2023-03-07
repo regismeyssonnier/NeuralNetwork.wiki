@@ -10,7 +10,7 @@ Run the file mycam.py !!!!!! Made with python, openCV and tensorflow !!!!!!!!!
 
 ![glass](https://user-images.githubusercontent.com/67794100/223568091-719d544e-d719-4785-9d5e-26be8a3117d2.png)
 
-# 2. Creat his own model
+# 2. Create his own model
 
 To create your own model (neural network).
 
