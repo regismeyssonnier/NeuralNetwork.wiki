@@ -9,3 +9,42 @@ Look at the code for more info !!!!!! 🤣
 Run the file mycam.py !!!!!! Made with python, openCV and tensorflow !!!!!!!!!
 
 ![glass](https://user-images.githubusercontent.com/67794100/223568091-719d544e-d719-4785-9d5e-26be8a3117d2.png)
+
+# 2. Creat his own model
+
+To create your own model (neural network).
+
+Use the class MyNetwork: 
+
+```python
+    mynet = MyNetwork("regis", 180, 180, "image/copy")
+    mynet.init_model(25, 0.2)
+    mynet.create_model()  
+    mynet.train_model(10)
+    mynet.get_history()
+    mynet.save_model("model/yournamemodel") 
+```
+
+# 3. Create your photo
+
+Run **`mycam.py`**, modify a little the code if it dooesn't run like the path ...
+
+Take your photo by pushing the **_`key p`_**, (key == 112 in the code). And train the model with it !!!
+
+Take about ****250 photo**** of you in different angle, and **another category** of photo who **_different of your face_**(😵‍💫 ).
+
+Thus, you create your directory in image/yourname and the other category image/photodifferentofyou. This will be your dataset for the model.
+
+# 4. Load the model
+
+Uncomment this code in mynetwork.py(it is uncommented), and load the model with this code.
+
+```python
+    mynet = MyNetwork("regis", 180, 180, "image/copy")
+    mynet.load_model("model/regismodel")
+    mynet.predict("image/test.png")
+```
+
+# 5. Final
+
+Run **_`mycam.py`_** to show that !!!!!!!!
