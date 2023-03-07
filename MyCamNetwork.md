@@ -31,7 +31,7 @@ Run **`mycam.py`**, modify a little the code if it dooesn't run like the path ..
 
 Take your photo by pushing the **_`key p`_**, (key == 112 in the code). And train the model with it !!!
 
-Take about ****250 photo**** of you in different angle, and **another category** of photo who **_different of your face_**(😵‍💫 ).
+Take about ****250 photo**** of you in different angle, and **another category** of photo who is **_different of your face_**(😵‍💫 ).
 
 Thus, you create your directory in image/yourname and the other category image/photodifferentofyou. This will be your dataset for the model.
 
