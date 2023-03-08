@@ -45,6 +45,16 @@ Uncomment this code in mynetwork.py(it is uncommented), and load the model with 
     mynet.predict("image/test.png")
 ```
 
-# 5. Final
+# 5. Filter
+
+Look at the Key code and try some fun filter like sobel, colored, canny, hough
+
+# 6. Soon a game
+
+Push **_`t key `_**and after that _****track your hand by a circle****_ who displays it. After again, push **_`g key`_**  
+
+and try to _**catch the ball**_ or fight it by hittin' in that ball with **_`your tracked hand`_** !!!!!  
+
+# Final
 
 Run **_`mycam.py`_** to show that !!!!!!!!
