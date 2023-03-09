@@ -56,6 +56,32 @@ Push **_`t key `_**and after that _****track your hand by a circle****_ who disp
 
 and try to _**catch the ball**_ or fight it by hittin' in that ball with **_`your tracked hand`_** !!!!!  
 
+# 7. Audio detection
+
+With **_`MySound Class`_** in mysound.py **record your voice** in saying who is it, and with other sentence, to create a **neural network** 
+
+who _**recognize your voice**_. To create the audio neural network use the **_`class MyAudio`_** in myaudio.py like that 👍 :`
+
+This is the code for record your voice:
+
+```python
+    mysound = MySound("regis.wav")
+    mysound.record(3, 16000, 1)
+    mysound.wait()
+    mysound.save()
+    mysound.play()
+```
+
+And this is the code to create the model who will recognize your voice:
+
+```python 
+    myaudio = MyAudio("sound")
+    myaudio.init_model(64)
+    myaudio.create_model()
+    myaudio.test_model()
+    myaudio.save_model("model/audiomodel")
+```
+
 # Final
 
 Run **_`mycam.py`_** to show that !!!!!!!!
