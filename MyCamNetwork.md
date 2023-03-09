@@ -82,9 +82,9 @@ And this is the code to create the model who will recognize your voice:
     myaudio.save_model("model/audiomodel")
 ```
 
-You have to create a **_`sound directory`_** with _**`subdirectory`**_ with the name of their **class** like for the image. For example, no, yes, 
+You have to create a **_`sound directory`_** with _**`subdirectory`**_ with the name of their **class** like for the image. 
 
-or _**who**_ (for who is it sentence). Their subdirectory will store your voice record like i mention above.
+For example, no, yes, or _**who**_ (for who is it sentence). Their subdirectory will store your voice record like i mention above.
 
 In the application, you have to use the **_`d key`_** to do this job for using the voice recognition action. 
 
