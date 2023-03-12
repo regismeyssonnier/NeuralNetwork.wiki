@@ -67,3 +67,27 @@ The backprop5 calculate the **weight** for the last layer with the gradient desc
 
 This **backpropagation technique** gives **better result**, and run **better with a fastest computer**.
 
+## 3. Best Backpropagation
+
+This the best backpropagation that i found. The fastest way to calculate that 👍 
+
+```python
+    def backward_youtube(self, batch_sz):
+
+        reg = 0.01 * (np.sum(np.square(self.layer1w)) + np.sum(np.square(self.layerow))) / (2*batch_sz)
+       
+        error = (self.cost / batch_sz) + reg
+        self.layerob -= self.LR * error
+        dw = np.outer(error, self.layer1).T + 0.01 * self.layerow
+        adam = Adam(learning_rate = self.LR)
+        self.layerow = adam.update(self.layerow, dw)
+
+        error = np.dot(self.layerow, error) * self.dleaky_relu(self.layer1)
+        self.layer1b -= self.LR * error
+        dw2 = np.outer(error, self.input).T+ 0.01 * self.layer1w
+        adam = Adam(learning_rate = self.LR)
+        self.layer1w = adam.update(self.layer1w, dw2)
+
+        self.cost = np.array([0.0, 0.0, 0.0, 0.0])
+```
+
