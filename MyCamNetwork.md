@@ -88,6 +88,12 @@ For example, no, yes, or _**who**_ (for who is it sentence). Their subdirectory 
 
 In the application, you have to use the **_`d key`_** to do this job for using the voice recognition action. 
 
+# 8. Soon an AI vocal
+
+**_`Push b`_** and **_ask_** : "Mets le filtre s noir", ou "Mets le jeu", or other _**command**_ see in the code. 
+
+And the assistant **answer** and put what you **asked in action**.
+
 # Final
 
 Run **_`mycam.py`_** to show that !!!!!!!!
