@@ -102,6 +102,6 @@ And the assistant **answer** and put what you **asked in action**.
 
 Run **_`mycam.py`_** to show that !!!!!!!!
 
-PS: Don't forget to install **open-cv-contrib, vosk, gtts, playsound, sounddevice, scipy, tensorflow, matplotlib**...
+PS: Don't forget to install **open-cv-contrib, spacy, vosk, gtts, playsound, sounddevice, scipy, tensorflow, matplotlib**...
 
  _**DON'T WORRY**_  see in the code or on the internet for help !!!!
