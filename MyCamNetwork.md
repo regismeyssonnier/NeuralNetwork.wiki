@@ -56,6 +56,10 @@ Push **_`t key `_**and after that _****track your hand by a circle****_ who disp
 
 and try to _**catch the ball**_ or fight it by hittin' in that ball with **_`your tracked hand`_** !!!!!  
 
+This is the game :
+
+![cam](https://user-images.githubusercontent.com/67794100/225127107-801724d7-2d99-4530-b2b1-fea5ed4fd811.png)
+
 # 7. Audio detection
 
 With **_`MySound Class`_** in mysound.py **record your voice** in saying who is it, and with other sentence, to create a **neural network** 
